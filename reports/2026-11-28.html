@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 2026-11-28</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f5f5f7;
+    color: #1d1d1f;
+    line-height: 1.8;
+    padding: 32px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.04), 0 1px 4px rgba(0,0,0,0.02);
+  }
+
+  /* 头部 */
+  .header {
+    background: #fafafa;
+    color: #1d1d1f;
+    padding: 48px 40px 36px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .header h1 {
+    font-size: 34px; font-weight: 700; letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #1d1d1f 0%, #555 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .header .date {
+    font-size: 14px; color: #86868b; margin-top: 8px;
+    font-weight: 500; letter-spacing: 2px; text-transform: uppercase;
+  }
+
+  /* 内容区 */
+  .section {
+    padding: 40px;
+    border-bottom: 1px solid #f5f5f7;
+  }
+  .section:last-of-type { border-bottom: none; }
+
+  .section h2 {
+    font-size: 22px; font-weight: 700; margin-bottom: 24px;
+    color: #1d1d1f; letter-spacing: -0.3px;
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  /* 深度分析 */
+  .deep-item { margin-bottom: 32px; }
+  .deep-item:last-child { margin-bottom: 0; }
+  .deep-item h3 {
+    font-size: 17px; font-weight: 600; color: #1d1d1f;
+    margin-bottom: 12px; letter-spacing: -0.2px;
+  }
+  .deep-item p {
+    margin-bottom: 12px; text-indent: 2em;
+    font-size: 15px; color: #424245; font-weight: 400;
+  }
+
+  /* 快讯列表 */
+  .quick-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .quick-list li {
+    padding: 14px 18px;
+    background: #fafafa; border-radius: 12px;
+    font-size: 14px; color: #424245;
+    transition: background 0.2s;
+  }
+
+  /* 工具卡片 */
+  .tool-item {
+    margin-bottom: 12px; padding: 20px 24px;
+    background: #fafafa; border-radius: 16px;
+    border: 1px solid #f0f0f0;
+  }
+  .tool-item:last-child { margin-bottom: 0; }
+  .tool-item h4 { font-size: 16px; font-weight: 600; margin-bottom: 6px; color: #1d1d1f; }
+  .tool-item p { font-size: 14px; color: #6e6e73; line-height: 1.7; }
+
+  /* === 内联着色类 === */
+  .c-name  {
+    color: #0071e3; font-weight: 600;
+    background: #f0f7ff; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-data  {
+    color: #e05a00; font-weight: 700;
+    background: #fff5ee; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-warn  {
+    color: #d12b2b; font-weight: 700;
+    background: #fff0f0; padding: 2px 10px; border-radius: 6px;
+  }
+  .c-good  {
+    color: #1b8a3d; font-weight: 600;
+    background: #edfaf1; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-tech  {
+    color: #894ecc; font-weight: 600;
+    background: #f6f0ff; padding: 2px 8px; border-radius: 6px;
+  }
+
+  /* 分隔线 */
+  hr.divider {
+    border: none; border-top: 1px solid #f0f0f0; margin: 28px 0;
+  }
+
+  /* 页脚 */
+  .footer {
+    text-align: center; padding: 28px;
+    font-size: 12px; color: #aeaeb2; font-weight: 500;
+    letter-spacing: 1px; background: #fafafa;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- 头部 -->
+  <div class="header">
+    <h1>🔥 AI 日报 2026-11-28</h1>
+    <div class="date">每日自动生成 · 数据来源 aihot.virxact.com</div>
+  </div>
+
+  <!-- 🔥 深度分析 -->
+  <div class="section">
+    <h2>📰 深度分析</h2>
+
+    <div class="deep-item">
+      <h3>1. 今天没有新闻，这本身是个信号</h3>
+      <p>先说清楚事实：今天的数据源返回的是 <span class="c-warn">抓取失败（错误码 567，被拦截）</span>，不是"AI 圈集体放假"。所以这份日报里没有任何新产品、新模型、新融资——<span class="c-warn">我不会给你编</span>。但作为每天要出内容的人，这件事值得你花三分钟想一层。</p>
+      <p>第一，<span class="c-name">aihot</span> 这类聚合站本质是"二手信息管道"，它被拦、限流、改接口是常态。你如果把它设成内容选题的唯一上游，就等于把日更的命门交给了别人的服务器。<span class="c-data">567</span> 这种错误在爬虫世界里几乎是每月必遇的例行故障，但对一个"每天早上要看日报再决定拍什么"的编导来说，就是当天选题直接断供。这不是技术问题，是<span class="c-warn">供应链单点风险</span>。</p>
+      <p>第二，反过来说，正因为二手管道不稳，<span class="c-good">一手信息源的价值反而在升高</span>。官方博客、产品更新日志、模型发布页、应用商店版本记录——这些东西不会"被拦截"，而且往往比聚合站早 <span class="c-data">几小时到一天</span>。对实体老板账号来说，"我比同行早知道半天"就是内容势能。你今天与其等日报恢复，不如把 3-5 个你真正关心的源头（比如你客户所在行业的工具厂商、你常用的剪辑/文案工具官方更新页）手动加进浏览器收藏夹，形成一个"编导自己的信息台"。</p>
+      <p>第三，给做 vibe coding 的你一个直接结论：<span class="c-warn">凡是依赖单一第三方接口的产品原型，都要在设计阶段就准备降级路径</span>。今天这个 567 就是最好的教材——你的原型如果只调一个 API、没有缓存、没有兜底文案、失败就白屏，那它离"能给实体老板演示"还差得远。加一层本地缓存（上次成功的数据先顶着）、加一句人话错误提示（"今日数据延迟，以下为昨日内容"），成本极低，但体验是<span class="c-good">从"崩了"变成"稳"</span>的质变。这一条，比任何一条热点新闻都更值得你今天动手。</p>
+    </div>
+
+    <div class="deep-item">
+      <h3>2. 给实体老板做内容的人，怎么应对"信息空窗日"</h3>
+      <p>既然是空窗日，聊点更实用的：<span class="c-good">没有 AI 新闻的日子，恰恰是做"存量内容"的好日子</span>。你的客户是线下实体老板，他们刷短视频要的不是"今天 OpenAI 又发了什么"，而是"我这店能不能用上、怎么用、能省多少钱"。这两件事之间有个巨大的<span class="c-good">信息翻译差</span>，而这个差值不会因为新闻停更而消失。</p>
+      <p>具体怎么落地？我建议你把"追热点"和"做存量"按 <span class="c-data">3 : 7</span> 配比。热点负责拉新和蹭流量，存量负责建立"这人真懂我行业"的信任。<span class="c-warn">纯追热点的账号，粉丝是冲着新闻来的，不是冲着你来的</span>，一旦你某天没抢到热点，掉量非常快。而存量内容——比如"餐饮店用 AI 改菜单文案的三个坑"、"服装店老板自己剪短视频的最省事流程"——这种东西三个月后还有人搜、还有人评论，是真正的资产。</p>
+      <p>那存量选题从哪来？就从你手头的客户身上挖。你每天改的那些脚本、判断的那些数据、写过的那些文案，本身就是素材库。<span class="c-name">把"我给 A 老板改脚本"的私活，抽象成"实体店脚本改写的通用套路"</span>，再拍出来——这就是内容护城河，而且别人抄不走，因为这是你的一手经验。今天信息源断了，正好逼你把过去一个月的私活盘一遍，我敢说至少能产出 <span class="c-data">5-8 条</span>能打的存量选题。</p>
+      <p>最后提醒一句：<span class="c-warn">别在空窗日硬编"重磅消息"</span>。实体老板圈子小、认人、记性好，你今天编一条假新闻博眼球，明天在饭局上被同行戳穿，损失的是整个账号的可信度。宁可发一条"今天没啥大事，聊聊我上周帮一个火锅店老板省了两万块的事"，这种内容反而更受欢迎。</p>
+    </div>
+  </div>
+
+  <!-- 📋 快讯 -->
+  <div class="section">
+    <h2>📋 快讯速览</h2>
+    <ul class="quick-list">
+      <li><span class="c-name">aihot.virxact.com</span>：今日新闻接口返回 <span class="c-data">错误码 567（blocked）</span>，请求 ID <span class="c-data">850212728267752712</span>，抓取链路被拦截，<span class="c-warn">今日无有效新闻入库</span></li>
+      <li><span class="c-name">数据管道健康度</span>：单点依赖的二手聚合源出现故障，<span class="c-warn">日报生成链路今日降级</span>，建议尽快补充 <span class="c-data">3-5 个</span>一手信息源作为备份</li>
+      <li><span class="c-name">编导工作流</span>：热点断供日建议切换为<span class="c-good">存量内容生产模式</span>，利用手头客户案例沉淀 <span class="c-data">5-8 条</span>可复用选题</li>
+      <li><span class="c-name">Vibe Coding 原型</span>：本次故障验证了一条设计原则——凡依赖单一第三方接口的产品，<span class="c-warn">必须内置缓存与降级方案</span>，否则演示即翻车</li>
+    </ul>
+  </div>
+
+  <!-- 🎬 编导可用的 -->
+  <div class="section">
+    <h2>🎬 编导可用的</h2>
+    <div class="tool-item">
+      <h4>「信息源备份清单」文件夹</h4>
+      <p>别把选题命脉交给一个聚合站。在浏览器或备忘录里建一个固定清单：你客户行业相关的工具厂商官网更新页、你日常用的剪辑/文案/数据工具的发版记录、两三个你信任的原创博主。每天花 10 分钟扫一遍，比等日报更早、更准，而且这些源头几乎永远不会"被拦截"。</p>
+    </div>
+    <div class="tool-item">
+      <h4>「存量选题盘点表」一次盘清</h4>
+      <p>把过去一个月你给客户改过的脚本、做过的数据判断、写过的文案，用一张表列出来，分三栏：<strong>做了什么 / 解决了什么具体问题 / 能不能抽象成通用套路</strong>。第三条能写出来的，就是能拍的存量选题。今天信息空窗，正好干这个，别刷手机。</p>
+    </div>
+    <div class="tool-item">
+      <h4>3 : 7 内容配比法</h4>
+      <p>热点内容占三成、存量内容占七成。热点负责拉新，存量负责留人。<span class="c-warn">纯追热点的账号掉量最凶</span>，因为粉丝是冲新闻来的、不是冲你来的。把这个配比写进你的选题排期表，空窗日就不会慌。</p>
+    </div>
+    <div class="tool-item">
+      <h4>空窗日专用开场白模板</h4>
+      <p>"今天行业没啥大新闻，正好聊聊我上周碰到的一个真实案例——" 这种开场对实体老板账号非常安全，既诚实又有干货感。比起硬追一条自己都没吃透的热点，这条更容易涨粉、掉粉更少。</p>
+    </div>
+  </div>
+
+  <!-- 🛠️ Vibe Coding 可玩的 -->
+  <div class="section">
+    <h2>🛠️ Vibe Coding 可玩的</h2>
+    <div class="tool-item">
+      <h4>给原型加一层「缓存兜底」</h4>
+      <p>今天这个 567 就是现成需求单：你的任何拉数据原型，都应该在接口失败时自动读取上一次成功的结果，并在页面顶部显示一句人话提示——"今日数据延迟，以下为昨日内容"。技术上就是把成功响应往本地存储里存一份，读取失败就回退。代码量很小，但这是"能演示"和"一演示就白屏"的分水岭。</p>
+    </div>
+    <div class="tool-item">
+      <h4>「错误码翻译器」小功能</h4>
+      <p>给实体老板看的产品，最忌讳弹一堆 567、500、timeout。<span class="c-tech">做一个简单的错误码到人话的映射表</span>：567 → "数据源暂时不可用，已为你展示最近一次结果"；网络超时 → "网络有点慢，稍后自动重试"。这是纯产品思维活，不需要什么技术背景，但用户体感差距是数量级的。</p>
+    </div>
+    <div class="tool-item">
+      <h4>多源聚合 + 自动降级</h4>
+      <p>如果你想做一个"编导选题助手"原型，别只接一个数据源。设计成"主源 + 备源 + 本地缓存"三层，任一失败自动往下走。<span class="c-good">这种"永不白屏"的架构，比功能多更值得给客户演示</span>。今天正好拿真实的故障数据当测试用例，比你自己造的假数据靠谱得多。</p>
+    </div>
+    <div class="tool-item">
+      <h4>用「故障日」当产品文案素材</h4>
+      <p>一个反直觉的点：把你的产品在遇到故障时的那句提示文案，当成品牌资产来打磨。用户记不住你功能多强，但会记住"这家崩了还知道跟我好好说话"。这条对做实体老板生意的产品尤其成立——他们见惯了冷冰冰的系统报错。</p>
+    </div>
+  </div>
+
+  <div class="footer">AI 日报 · 每日自动生成</div>
+</div>
+</body>
+</html>
