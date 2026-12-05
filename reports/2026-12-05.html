@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 2026-12-05</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f5f5f7;
+    color: #1d1d1f;
+    line-height: 1.8;
+    padding: 32px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.04), 0 1px 4px rgba(0,0,0,0.02);
+  }
+
+  /* 头部 */
+  .header {
+    background: #fafafa;
+    color: #1d1d1f;
+    padding: 48px 40px 36px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .header h1 {
+    font-size: 34px; font-weight: 700; letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #1d1d1f 0%, #555 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .header .date {
+    font-size: 14px; color: #86868b; margin-top: 8px;
+    font-weight: 500; letter-spacing: 2px; text-transform: uppercase;
+  }
+
+  /* 内容区 */
+  .section {
+    padding: 40px;
+    border-bottom: 1px solid #f5f5f7;
+  }
+  .section:last-of-type { border-bottom: none; }
+
+  .section h2 {
+    font-size: 22px; font-weight: 700; margin-bottom: 24px;
+    color: #1d1d1f; letter-spacing: -0.3px;
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  /* 深度分析 */
+  .deep-item { margin-bottom: 32px; }
+  .deep-item:last-child { margin-bottom: 0; }
+  .deep-item h3 {
+    font-size: 17px; font-weight: 600; color: #1d1d1f;
+    margin-bottom: 12px; letter-spacing: -0.2px;
+  }
+  .deep-item p {
+    margin-bottom: 12px; text-indent: 2em;
+    font-size: 15px; color: #424245; font-weight: 400;
+  }
+
+  /* 快讯列表 */
+  .quick-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .quick-list li {
+    padding: 14px 18px;
+    background: #fafafa; border-radius: 12px;
+    font-size: 14px; color: #424245;
+    transition: background 0.2s;
+  }
+
+  /* 工具卡片 */
+  .tool-item {
+    margin-bottom: 12px; padding: 20px 24px;
+    background: #fafafa; border-radius: 16px;
+    border: 1px solid #f0f0f0;
+  }
+  .tool-item:last-child { margin-bottom: 0; }
+  .tool-item h4 { font-size: 16px; font-weight: 600; margin-bottom: 6px; color: #1d1d1f; }
+  .tool-item p { font-size: 14px; color: #6e6e73; line-height: 1.7; }
+
+  /* === 内联着色类 === */
+  .c-name  {
+    color: #0071e3; font-weight: 600;
+    background: #f0f7ff; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-data  {
+    color: #e05a00; font-weight: 700;
+    background: #fff5ee; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-warn  {
+    color: #d12b2b; font-weight: 700;
+    background: #fff0f0; padding: 2px 10px; border-radius: 6px;
+  }
+  .c-good  {
+    color: #1b8a3d; font-weight: 600;
+    background: #edfaf1; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-tech  {
+    color: #894ecc; font-weight: 600;
+    background: #f6f0ff; padding: 2px 8px; border-radius: 6px;
+  }
+
+  /* 状态提示块 */
+  .notice {
+    padding: 24px 28px;
+    background: #fffbf5;
+    border: 1px solid #ffe8cf;
+    border-radius: 16px;
+    font-size: 14px;
+    color: #6e5335;
+    line-height: 1.9;
+  }
+  .notice strong { color: #1d1d1f; }
+
+  /* 分隔线 */
+  hr.divider {
+    border: none; border-top: 1px solid #f0f0f0; margin: 28px 0;
+  }
+
+  /* 页脚 */
+  .footer {
+    text-align: center; padding: 28px;
+    font-size: 12px; color: #aeaeb2; font-weight: 500;
+    letter-spacing: 1px; background: #fafafa;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- 头部 -->
+  <div class="header">
+    <h1>🔥 AI 日报 2026-12-05</h1>
+    <div class="date">每日自动生成 · 数据来源 aihot.virxact.com</div>
+  </div>
+
+  <!-- 数据获取说明 -->
+  <div class="section">
+    <h2>⚠️ 今日数据未取到</h2>
+    <div class="notice">
+      <p><strong>今日抓取接口返回异常：</strong>返回码 <span class="c-warn">blocked / 567</span>，请求 ID <span class="c-data">1531867503299180546</span>。</p>
+      <p style="margin-top:10px;">按本报告「<strong>不编造不存在的信息</strong>」的硬性约束，今日<strong>不输出未经核实的新闻、数据与产品名</strong>。下方保留栏目结构，等接口恢复后即可自动填充。</p>
+      <p style="margin-top:10px;">这属于源站访问策略拦截，<strong>不是当日 AI 行业无事发生</strong>——请勿据此做业务判断。</p>
+    </div>
+  </div>
+
+  <!-- 🔥 深度分析 -->
+  <div class="section">
+    <h2>📰 深度分析</h2>
+    <div class="deep-item">
+      <h3>今日缺稿：情报断档时，编导该怎么应对</h3>
+      <p>今天这条值得单独说，因为它不只关乎 AI 日报，也关乎你给实体老板做内容时的真实处境：<span class="c-warn">信息源断档是常态，不是意外</span>。做短视频编导的都知道，最怕的不是没有灵感，而是被逼着用不确定的信息去填一条“今天必须发”的内容。老板不会因为接口挂了就原谅你今天没选题，但如果你拿一条假消息去剪，翻车成本是<span class="c-data">10 倍以上</span>——删稿、道歉、信任折损，实体老板最在意的“专业感”一次就没了。</p>
+      <p>所以我的建议是：<span class="c-good">把“断源”当成一个可预设的内容动作</span>。你能不能建一个“备用选题池”，比如你手上积累的<span class="c-data">20 条</span>行业常识类、方法论类、客户案例类脚本，平时不急着发，专门用来兜底？这类内容不依赖当日新闻，但同样能服务你的目标客户——线下实体老板最缺的其实不是“今天 AI 又出了啥”，而是“我这个小店到底该怎么用 AI”。<span class="c-good">新闻是流量入口，方法论才是成交入口</span>。</p>
+      <p>再看这件事对你业余 vibe coding 的启发。<span class="c-warn">任何一个依赖外部接口的产品，都必须处理“接口挂了”这一状态</span>。你给客户做的原型，如果有“每日数据”这类模块，记得做三件事：一是接口失败时给出明确状态，别让界面空白让人以为今天数据就是零；二是准备本地缓存或上一次成功的快照，用“最后更新时间”标注出来；三是把错误码和 requestId 原样暴露给使用者，方便排查。这三步加起来不到<span class="c-data">半小时</span>的工作量，但它决定你的原型是“能演示”还是“能交付”。</p>
+      <p>最后落到判断上：<span class="c-warn">不要因为一天的断源就怀疑工具链</span>，但也不要假设工具链永远在线。<span class="c-good">把可靠性设计前置，比追每天的新闻更重要</span>。今天的报告先到这儿，明天接口恢复我会把缺的两天合并成一份“补课版”，重点说清这两天的行业主线变化，你可以先按这个节奏安排选题排期。</p>
+    </div>
+  </div>
+
+  <!-- 📋 快讯 -->
+  <div class="section">
+    <h2>📋 快讯速览</h2>
+    <ul class="quick-list">
+      <li>今日抓取接口返回 <span class="c-warn">blocked / 567</span>，<span class="c-name">数据源</span>未返回任何有效新闻，<span class="c-data">0 条</span>可核实快讯，故不填充。</li>
+      <li>接口排障链接由源站提供：<span class="c-name">aihot.virxact.com</span> 的 API 恢复说明页，报错请求标识 <span class="c-data">1531867503299180546</span>。</li>
+      <li>处置原则：<span class="c-warn">宁可少推一条，也不编造</span>；本期报告结构保留，待源站恢复后正常回填。</li>
+    </ul>
+  </div>
+
+  <!-- 🎬 编导可用的 -->
+  <div class="section">
+    <h2>🎬 编导可用的</h2>
+    <div class="tool-item">
+      <h4>断源日的选题兜底法</h4>
+      <p>平时就建一个“备用选题池”，攒 <span class="c-data">20 条</span>不依赖当日新闻的脚本（行业常识、避坑清单、客户案例、老板问答）。今天这种日子直接调出来拍，不用临时硬编。这类内容的<span class="c-good">转化率往往比追热点更高</span>，因为看的人本来就是来学方法的。</p>
+    </div>
+    <div class="tool-item">
+      <h4>写给实体老板的“AI 怎么用”三连脚本</h4>
+      <p>第一集讲“店里哪个环节最该先上 AI”（拍菜单、拍排班、拍客服话术）；第二集讲“哪些活千万别交给 AI”（涉及承诺、报价、售后责任）；第三集拍一条真实老板的改造前后对比。三集都<span class="c-warn">不需要当天的新闻素材</span>，随时能出，适合填排期空档。</p>
+    </div>
+    <div class="tool-item">
+      <h4>数据引用纪律卡</h4>
+      <p>给自己定一条硬规矩：凡是数字、金额、比例，必须<span class="c-warn">有出处截图</span>才进脚本。今天接口挂掉就是最好的演练——没有出处就不讲数字，只讲判断和场景。这会让你在老板面前的“可信度”变得可积累。</p>
+    </div>
+  </div>
+
+  <!-- 🛠️ Vibe Coding 可玩的 -->
+  <div class="section">
+    <h2>🛠️ Vibe Coding 可玩的</h2>
+    <div class="tool-item">
+      <h4>给原型加“接口挂了”的友好态</h4>
+      <p>任何调用外部数据的模块，都做三态：成功、加载中、失败。失败态里显示<span class="c-name">错误码</span>（如 567）、<span class="c-name">requestId</span> 和一个“重试”按钮，再补一句“这不是当前数据为空”。这是原型从“能跑”到“能交付”的分水岭。</p>
+    </div>
+    <div class="tool-item">
+      <h4>本地缓存 + 最后更新时间戳</h4>
+      <p>把上一次成功拉到的数据存进浏览器本地或一个小文件里，界面顶部永远显示“数据截至 <span class="c-data">YYYY-MM-DD HH:mm</span>”。接口挂了也能演示，客户看到的不是一个空页面，而是一份<span class="c-good">带时间戳的快照</span>。</p>
+    </div>
+    <div class="tool-item">
+      <h4>日报类产品的“补课版”模式</h4>
+      <p>留一个“合并补发”的入口：断档几天后，自动把缺失区间合并成一份带<span class="c-tech">日期区间标记</span>的汇总。对使用日报的人（也就是你自己）来说，这比每天孤立的条目更接近“主线变化”，是个很容易被低估的小功能。</p>
+    </div>
+  </div>
+
+  <div class="footer">AI 日报 · 每日自动生成 · 今日部分栏目因数据源异常暂缺</div>
+</div>
+</body>
+</html>
