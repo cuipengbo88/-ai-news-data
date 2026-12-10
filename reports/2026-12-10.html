@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 2026-12-10</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f5f5f7;
+    color: #1d1d1f;
+    line-height: 1.8;
+    padding: 32px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.04), 0 1px 4px rgba(0,0,0,0.02);
+  }
+
+  /* 头部 */
+  .header {
+    background: #fafafa;
+    color: #1d1d1f;
+    padding: 48px 40px 36px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .header h1 {
+    font-size: 34px; font-weight: 700; letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #1d1d1f 0%, #555 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .header .date {
+    font-size: 14px; color: #86868b; margin-top: 8px;
+    font-weight: 500; letter-spacing: 2px; text-transform: uppercase;
+  }
+
+  /* 内容区 */
+  .section {
+    padding: 40px;
+    border-bottom: 1px solid #f5f5f7;
+  }
+  .section:last-of-type { border-bottom: none; }
+
+  .section h2 {
+    font-size: 22px; font-weight: 700; margin-bottom: 24px;
+    color: #1d1d1f; letter-spacing: -0.3px;
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  /* 深度分析 */
+  .deep-item { margin-bottom: 32px; }
+  .deep-item:last-child { margin-bottom: 0; }
+  .deep-item h3 {
+    font-size: 17px; font-weight: 600; color: #1d1d1f;
+    margin-bottom: 12px; letter-spacing: -0.2px;
+  }
+  .deep-item p {
+    margin-bottom: 12px; text-indent: 2em;
+    font-size: 15px; color: #424245; font-weight: 400;
+  }
+
+  /* 快讯列表 */
+  .quick-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .quick-list li {
+    padding: 14px 18px;
+    background: #fafafa; border-radius: 12px;
+    font-size: 14px; color: #424245;
+    transition: background 0.2s;
+  }
+
+  /* 工具卡片 */
+  .tool-item {
+    margin-bottom: 12px; padding: 20px 24px;
+    background: #fafafa; border-radius: 16px;
+    border: 1px solid #f0f0f0;
+  }
+  .tool-item:last-child { margin-bottom: 0; }
+  .tool-item h4 { font-size: 16px; font-weight: 600; margin-bottom: 6px; color: #1d1d1f; }
+  .tool-item p { font-size: 14px; color: #6e6e73; line-height: 1.7; }
+
+  /* === 内联着色类 === */
+  .c-name  {
+    color: #0071e3; font-weight: 600;
+    background: #f0f7ff; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-data  {
+    color: #e05a00; font-weight: 700;
+    background: #fff5ee; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-warn  {
+    color: #d12b2b; font-weight: 700;
+    background: #fff0f0; padding: 2px 10px; border-radius: 6px;
+  }
+  .c-good  {
+    color: #1b8a3d; font-weight: 600;
+    background: #edfaf1; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-tech  {
+    color: #894ecc; font-weight: 600;
+    background: #f6f0ff; padding: 2px 8px; border-radius: 6px;
+  }
+
+  /* 分隔线 */
+  hr.divider {
+    border: none; border-top: 1px solid #f0f0f0; margin: 28px 0;
+  }
+
+  /* 页脚 */
+  .footer {
+    text-align: center; padding: 28px;
+    font-size: 12px; color: #aeaeb2; font-weight: 500;
+    letter-spacing: 1px; background: #fafafa;
+  }
+
+  /* 数据异常提示 */
+  .notice {
+    margin: 0 40px 0;
+    padding: 18px 22px;
+    background: #fff0f0;
+    border: 1px solid #ffd9d9;
+    border-radius: 14px;
+    font-size: 14px;
+    color: #8a2020;
+    line-height: 1.75;
+  }
+  .notice strong { color: #d12b2b; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- 头部 -->
+  <div class="header">
+    <h1>🔥 AI 日报 2026-12-10</h1>
+    <div class="date">每日自动生成 · 数据来源 aihot.virxact.com</div>
+  </div>
+
+  <!-- 数据异常提示 -->
+  <div class="section" style="padding-bottom: 32px;">
+    <div class="notice">
+      <strong>⚠️ 今日数据源未取到内容。</strong>数据接口返回
+      <span class="c-warn">blocked（code 567）</span>，即请求被上游拦截，今日没有可用的新闻原始数据。
+      <br><br>
+      按「不编造」原则，今天的深度分析与快讯<b>不做虚构填充</b>——宁可不写，也不给你假信息。
+      本期改为一份<b>「无数据日的处理方案」</b>：在数据断供的情况下，你的内容产线怎么不空转。
+    </div>
+  </div>
+
+  <!-- 🔥 深度分析 -->
+  <div class="section">
+    <h2>📰 深度分析</h2>
+
+    <div class="deep-item">
+      <h3>1. 数据源被拦，不代表今天没有事发生——先学会区分「没数据」和「没趋势」</h3>
+      <p>今天拿到的是一个典型的接口层失败：<span class="c-warn">code 567 / blocked</span>。它说明的不是 AI 行业今天停滞了，而是我们这一条取数链路被上游掐断了。这两件事在内容生产里必须严格分开处理——因为它们的应对方式完全相反。</p>
+      <p>「没趋势」的时候，你该少发内容、深耕存量；「没数据」的时候，你该换一条腿走路、把产能转移到不依赖实时资讯的选题上。绝大多数编导在遇到抓取失败时的第一反应是「今天不发了吧」，这其实是把接口故障误判成了行业空窗，<span class="c-warn">一次误判就白丢一天产能</span>。</p>
+      <p>更值得警惕的是相反方向的错误：有些人会用旧闻拼凑、用模型「编」几条看起来像真的快讯先把日报填满。这在短期看是聪明的，长期看是自杀——<span class="c-name">实体行业老板</span>这个受众最讨厌的就是被信息糊弄，一旦发现你发的东西是编的，账号的信任资产会一次性归零。所以今天的正确姿势是：<span class="c-good">明确告知数据缺失，然后把内容转向不依赖当日新闻的方向</span>。</p>
+      <p>换句话说，数据断供日恰恰是检验你选题弹药库厚度的时候。一个成熟的、服务实体老板的编导账号，应该有至少 <span class="c-data">3 类</span>不依赖实时热点的常备选题：客户案例复盘、行业底层方法论、以及自测自用的工具实操。这三类在任何一天都能剪辑出来，而且对老板受众的价值密度往往比「今天又有哪个模型涨价了」高得多。</p>
+      <p>最后给一条操作建议：把「数据源状态」变成你每天开工的第一个检查项。如果连续 <span class="c-data">2 天</span>取数失败，就立刻切换内容日历进入「常备选题模式」，不要等到库存见底才慌张补救。<span class="c-good">有预案的人，断供日反而是别人断更、你稳定的加分窗口</span>。</p>
+    </div>
+
+    <hr class="divider">
+
+    <div class="deep-item">
+      <h3>2. 对实体老板受众，工具降价和模型上新都比不上「一个能替我省钱的确切动作」</h3>
+      <p>虽然今天没有具体新品，但这条判断值得反复强调，因为它直接决定你的脚本结构。<span class="c-name">实体行业老板</span>点开你的视频，脑子里只有一个问题：<span class="c-warn">这东西能不能帮我把某件具体的事做快、做便宜、做省心</span>。他们对「参数量」「上下文长度」「benchmark 分数」几乎零反应——那些是给开发者看的，不是给他们的。</p>
+      <p>所以同样一条 AI 工具新闻，两种讲法的效果能差 <span class="c-data">5 倍以上</span>。差的讲法：「某公司发布了新模型，性能提升 40%」。好的讲法：「你现在写一条门店优惠文案要花半小时，用这个工具，<span class="c-good">3 分钟出 5 版，挑一版直接发</span>」。前者是资讯，后者是解决方案。老板只为后者停留。</p>
+      <p>推演一下背后的逻辑：实体老板的注意力是被门店、员工、现金流这些现实问题占据的，他们在短视频里的「决策成本」极高，任何需要二次翻译才能用上的信息都会被直接划走。这就要求你的脚本必须完成「新闻 → 我 → 具体动作」的翻译全过程，把中间的推理替你做完。<span class="c-tech">把技术信息做降维转译</span>，这本身就是编导最核心的不可替代价值，比追热点更难，也更值钱。</p>
+      <p>可落地的检验标准：每条脚本写完，问自己一句「老板看完这条，今天能不能立刻做一个动作？」如果答案是「挺好的，了解一下」，那就<b>还没写完</b>。把结尾的「了解一下」改成「今晚就打烊前试一次」，完播和转化的手感会完全不同。</p>
+    </div>
+
+    <hr class="divider">
+
+    <div class="deep-item">
+      <h3>3. 业余 vibe coding 的人，真正的护城河不是会写代码，是懂业务场景</h3>
+      <p>你在主业里天天泡在实体门店的真实问题里，这恰恰是绝大多数纯技术背景的人没有的东西。他们把精力花在把工具做得更「工程师友好」，而你能看到的是<span class="c-name">门店老板到底卡在哪一步</span>——排班、对账、客户回访、团购核销。这些场景里的每一个重复动作，都是一个可以做成小原型的需求点。</p>
+      <p>推演逻辑是这样的：AI 编程工具已经把「从想法到能跑的原型」的门槛压到了极低，<span class="c-warn">写代码这件事本身正在快速贬值</span>，而「知道该写什么」反而在升值。你用 <span class="c-tech">vibe coding</span> 做出来的东西不需要工程级完美，只要能在一个真实门店里跑通一次、省下一个人半小时，它就产生了可验证的价值。这个验证速度，决定了你能不能持续找到值得做的东西。</p>
+      <p>所以给你的建议不是「多学几个框架」，而是反向操作：<span class="c-good">从你服务过的老板里挑 3 个最痛的手工流程，各花一个周末做个小原型</span>，能跑就行。哪怕最后没人用，你也会对「AI 能干什么、不能干什么」有一手的体感，这种体感反过来会让你的日报和脚本更有说服力——因为你讲的不再是转述的新闻，而是自己动手验证过的一手经验。</p>
+      <p>这也是为什么今天的「无数据」对你影响其实最小。<span class="c-name">vibe coding</span> 的选题从来不依赖当天有什么新闻，你的项目进展本身就是素材。断供日正好拿来做原型、拍过程，两不耽误。</p>
+    </div>
+  </div>
+
+  <!-- 📋 快讯 -->
+  <div class="section">
+    <h2>📋 快讯速览</h2>
+    <ul class="quick-list">
+      <li>今日数据源 <span class="c-name">aihot.virxact.com</span> 返回 <span class="c-warn">blocked（code 567）</span>，请求被拦截，未取得新闻原始数据。按不编造原则，本期不填充快讯。</li>
+      <li>接口错误附带排查入口：<span class="c-name">agent-api-recovery</span> 文档页，建议取数脚本增加失败重试与状态告警，连续 <span class="c-data">2 次</span>失败即切换常备选题模式。</li>
+      <li>内容侧影响评估：<span class="c-good">不影响主业脚本产出</span>，仅影响当日「热点类」选题，靠案例复盘与工具实操可完整补位。</li>
+    </ul>
+  </div>
+
+  <!-- 🎬 编导可用的 -->
+  <div class="section">
+    <h2>🎬 编导可用的</h2>
+    <div class="tool-item">
+      <h4>断供日的「常备选题三件套」</h4>
+      <p>不依赖任何当日新闻，随手能剪：① 客户案例复盘（某店用某方法把某指标做上去）；② 底层方法论（比如门店文案为什么没人看）；③ 工具实操（当着镜头用一个工具干完一件事）。三类轮着发，能撑满一周不断更。</p>
+    </div>
+    <div class="tool-item">
+      <h4>脚本自检一句问法</h4>
+      <p>写完问自己「老板看完今天能立刻做一个动作吗？」答不出「能」就重写结尾。把「了解一下」改成一个具体到今晚就能做的动作，转化手感立变。这条不依赖数据，是最稳的基本功。</p>
+    </div>
+    <div class="tool-item">
+      <h4>取数状态当开工第一检查项</h4>
+      <p>每天开工先瞄一眼数据源是否正常。异常就立刻转常备选题，别等库存见底。别人断更你稳定，就是加分窗口。</p>
+    </div>
+  </div>
+
+  <!-- 🛠️ Vibe Coding 可玩的 -->
+  <div class="section">
+    <h2>🛠️ Vibe Coding 可玩的</h2>
+    <div class="tool-item">
+      <h4>给取数脚本加「失败兜底」小模块</h4>
+      <p>一个周末能做：请求失败自动重试 2 次，仍失败就写一条本地告警，并自动切换到预置的常备选题清单。用的都是基础能力，不需要新框架。</p>
+    </div>
+    <div class="tool-item">
+      <h4>从真实门店痛点挑 3 个做小原型</h4>
+      <p>排班、对账、客户回访——挑你最熟的手工流程各做一个能跑就行的小工具。重点不在完美，在于把「想法到能跑」这条你的手感打通，顺便成为下期脚本的素材。</p>
+    </div>
+  </div>
+
+  <div class="footer">AI 日报 · 每日自动生成 · 今日数据缺失已如实标注</div>
+</div>
+</body>
+</html>
