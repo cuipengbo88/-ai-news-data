@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 2026-12-18</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f5f5f7;
+    color: #1d1d1f;
+    line-height: 1.8;
+    padding: 32px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.04), 0 1px 4px rgba(0,0,0,0.02);
+  }
+
+  .header {
+    background: #fafafa;
+    color: #1d1d1f;
+    padding: 48px 40px 36px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .header h1 {
+    font-size: 34px; font-weight: 700; letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #1d1d1f 0%, #555 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .header .date {
+    font-size: 14px; color: #86868b; margin-top: 8px;
+    font-weight: 500; letter-spacing: 2px; text-transform: uppercase;
+  }
+
+  .section {
+    padding: 40px;
+    border-bottom: 1px solid #f5f5f7;
+  }
+  .section:last-of-type { border-bottom: none; }
+
+  .section h2 {
+    font-size: 22px; font-weight: 700; margin-bottom: 24px;
+    color: #1d1d1f; letter-spacing: -0.3px;
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  .deep-item { margin-bottom: 32px; }
+  .deep-item:last-child { margin-bottom: 0; }
+  .deep-item h3 {
+    font-size: 17px; font-weight: 600; color: #1d1d1f;
+    margin-bottom: 12px; letter-spacing: -0.2px;
+  }
+  .deep-item p {
+    margin-bottom: 12px; text-indent: 2em;
+    font-size: 15px; color: #424245; font-weight: 400;
+  }
+
+  .quick-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .quick-list li {
+    padding: 14px 18px;
+    background: #fafafa; border-radius: 12px;
+    font-size: 14px; color: #424245;
+    transition: background 0.2s;
+  }
+
+  .tool-item {
+    margin-bottom: 12px; padding: 20px 24px;
+    background: #fafafa; border-radius: 16px;
+    border: 1px solid #f0f0f0;
+  }
+  .tool-item:last-child { margin-bottom: 0; }
+  .tool-item h4 { font-size: 16px; font-weight: 600; margin-bottom: 6px; color: #1d1d1f; }
+  .tool-item p { font-size: 14px; color: #6e6e73; line-height: 1.7; }
+
+  .c-name  {
+    color: #0071e3; font-weight: 600;
+    background: #f0f7ff; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-data  {
+    color: #e05a00; font-weight: 700;
+    background: #fff5ee; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-warn  {
+    color: #d12b2b; font-weight: 700;
+    background: #fff0f0; padding: 2px 10px; border-radius: 6px;
+  }
+  .c-good  {
+    color: #1b8a3d; font-weight: 600;
+    background: #edfaf1; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-tech  {
+    color: #894ecc; font-weight: 600;
+    background: #f6f0ff; padding: 2px 8px; border-radius: 6px;
+  }
+
+  hr.divider {
+    border: none; border-top: 1px solid #f0f0f0; margin: 28px 0;
+  }
+
+  .footer {
+    text-align: center; padding: 28px;
+    font-size: 12px; color: #aeaeb2; font-weight: 500;
+    letter-spacing: 1px; background: #fafafa;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>🔥 AI 日报 2026-12-18</h1>
+    <div class="date">每日自动生成 · 数据来源 aihot.virxact.com</div>
+  </div>
+
+  <div class="section">
+    <h2>📰 深度分析</h2>
+    <div class="deep-item">
+      <h3>1. 今日数据源中断：抓取被拦截，日报内容暂缺</h3>
+      <p>今天这一期，素材没拿到。数据源 <span class="c-warn">aihot.virxact.com 直接返回了 blocked 拦截</span>，错误码 <span class="c-data">567</span>，请求 ID <span class="c-data">6455431280717313830</span>。换句话说，不是我筛选之后觉得今天没有值得讲的东西，而是<span class="c-warn">今天的新闻原始数据压根没进到流程里</span>。这个区别很重要：如果是筛选结果为空，可以理解为“今天确实没大事”；但阻断，意味着我们对今天的 AI 圈一无所知——可能风平浪静，也可能正好漏掉了某家大厂的重磅发布。</p>
+      <p>我处理这类中断的默认原则是：<span class="c-warn">宁可交白卷，不可编新闻</span>。日报的价值来自“你早上花三分钟就能跟上行业”，一旦开始为了让版面看起来满而塞进不确定的东西、过时半年的旧闻、或者“据业内人士透露”的模糊猜测，读者第一次踩坑之后，这份日报的可信度就没法重建了。所以今天上面这几块——深度分析、快讯、工具推荐——我全部留空，没有用回忆里的旧料去填。</p>
+      <p>对一位实体行业短视频编导来说，今天这个情况反而是个可以拿来用的观察点。你在给客户做选题的时候，也会碰到类似的“数据源断了”的时刻：平台后台崩了、行业群没人说话、竞品突然不更新了。与其焦虑“今天不更新会掉粉”，不如<span class="c-good">老实告诉客户和观众“今天数据源出问题，我先不给结论”</span>。实体老板本来就对“张口就来”的内容高度敏感，一个敢说“这个我不确定”的编导，往往比一个每条都说得斩钉截铁的编导更让人放心。信任是最慢的资产，也是最难重建的东西。</p>
+      <p>从机制上看，这类 <span class="c-tech">567 blocked</span> 错误通常跟请求频率、接口配额或者来源方的风控策略有关，属于<span class="c-data">可恢复型故障</span>，不是数据源下线。这意味着大概率明天就能正常拉到数据，不需要更换来源。我这边会在下一期正常把新闻补齐，如果连续两天都断，再做来源切换和备选方案。</p>
+      <p>最后给一个实用建议：如果你是从这个日报里拿选题、改脚本的，<span class="c-warn">今天的三个板块都不要当“今天没热点”来理解</span>。你可以在今天正常去看你关注的几个账号本身，或者让客户那边提供他们行业里的一手反馈，那比等日报更及时。<span class="c-good">缺口被诚实说出来的那一天，比编造出来的满版更有价值。</span></p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>📋 快讯速览</h2>
+    <ul class="quick-list">
+      <li><span class="c-warn">今日快讯抓取失败</span>：数据源 <span class="c-name">aihot.virxact.com</span> 返回 <span class="c-data">blocked / 567</span> 拦截错误，请求 ID <span class="c-data">6455431280717313830</span>，本期无快讯内容，<span class="c-warn">不补写、不猜测</span>。</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🎬 编导可用的</h2>
+    <div class="tool-item">
+      <h4>无新增工具推荐</h4>
+      <p>今日数据源被拦截（<span class="c-data">错误码 567</span>），没有拿到可以验证的新工具。按“不确定就不推”的原则，这里不填回忆里的旧工具——旧工具你自己记的比这更准。等下一期数据恢复后正常输出。</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>🛠️ Vibe Coding 可玩的</h2>
+    <div class="tool-item">
+      <h4>无新增项目推荐</h4>
+      <p>同样因为没有原始数据，本期不推新的可玩项目。一个可以顺手做的事：如果你自己也在调 AI 相关的接口，今天这个 <span class="c-tech">567 blocked</span> 例子挺值得记一下——<span class="c-good">给数据源失败留一个明确的分支</span>，前端显示“今日数据未获取”而不是空白页面，比悄悄降级成空列表体面得多。</p>
+    </div>
+  </div>
+
+  <div class="footer">AI 日报 · 每日自动生成</div>
+</div>
+</body>
+</html>
