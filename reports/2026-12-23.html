@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 2026-12-23</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f5f5f7;
+    color: #1d1d1f;
+    line-height: 1.8;
+    padding: 32px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.04), 0 1px 4px rgba(0,0,0,0.02);
+  }
+
+  /* 头部 */
+  .header {
+    background: #fafafa;
+    color: #1d1d1f;
+    padding: 48px 40px 36px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .header h1 {
+    font-size: 34px; font-weight: 700; letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #1d1d1f 0%, #555 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .header .date {
+    font-size: 14px; color: #86868b; margin-top: 8px;
+    font-weight: 500; letter-spacing: 2px; text-transform: uppercase;
+  }
+
+  /* 内容区 */
+  .section {
+    padding: 40px;
+    border-bottom: 1px solid #f5f5f7;
+  }
+  .section:last-of-type { border-bottom: none; }
+
+  .section h2 {
+    font-size: 22px; font-weight: 700; margin-bottom: 24px;
+    color: #1d1d1f; letter-spacing: -0.3px;
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  /* 深度分析 */
+  .deep-item { margin-bottom: 32px; }
+  .deep-item:last-child { margin-bottom: 0; }
+  .deep-item h3 {
+    font-size: 17px; font-weight: 600; color: #1d1d1f;
+    margin-bottom: 12px; letter-spacing: -0.2px;
+  }
+  .deep-item p {
+    margin-bottom: 12px; text-indent: 2em;
+    font-size: 15px; color: #424245; font-weight: 400;
+  }
+
+  /* 快讯列表 */
+  .quick-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .quick-list li {
+    padding: 14px 18px;
+    background: #fafafa; border-radius: 12px;
+    font-size: 14px; color: #424245;
+    transition: background 0.2s;
+  }
+
+  /* 工具卡片 */
+  .tool-item {
+    margin-bottom: 12px; padding: 20px 24px;
+    background: #fafafa; border-radius: 16px;
+    border: 1px solid #f0f0f0;
+  }
+  .tool-item:last-child { margin-bottom: 0; }
+  .tool-item h4 { font-size: 16px; font-weight: 600; margin-bottom: 6px; color: #1d1d1f; }
+  .tool-item p { font-size: 14px; color: #6e6e73; line-height: 1.7; }
+
+  /* 空状态 / 提示块 */
+  .notice {
+    background: #fafafa;
+    border: 1px solid #f0f0f0;
+    border-radius: 16px;
+    padding: 24px 28px;
+  }
+  .notice p {
+    font-size: 15px;
+    color: #424245;
+    margin-bottom: 10px;
+  }
+  .notice p:last-child { margin-bottom: 0; }
+
+  /* === 内联着色类 === */
+  .c-name  {
+    color: #0071e3; font-weight: 600;
+    background: #f0f7ff; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-data  {
+    color: #e05a00; font-weight: 700;
+    background: #fff5ee; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-warn  {
+    color: #d12b2b; font-weight: 700;
+    background: #fff0f0; padding: 2px 10px; border-radius: 6px;
+  }
+  .c-good  {
+    color: #1b8a3d; font-weight: 600;
+    background: #edfaf1; padding: 2px 8px; border-radius: 6px;
+  }
+  .c-tech  {
+    color: #894ecc; font-weight: 600;
+    background: #f6f0ff; padding: 2px 8px; border-radius: 6px;
+  }
+
+  /* 分隔线 */
+  hr.divider {
+    border: none; border-top: 1px solid #f0f0f0; margin: 28px 0;
+  }
+
+  /* 页脚 */
+  .footer {
+    text-align: center; padding: 28px;
+    font-size: 12px; color: #aeaeb2; font-weight: 500;
+    letter-spacing: 1px; background: #fafafa;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- 头部 -->
+  <div class="header">
+    <h1>🔥 AI 日报 2026-12-23</h1>
+    <div class="date">每日自动生成 · 数据来源 aihot.virxact.com</div>
+  </div>
+
+  <!-- 🔥 深度分析 -->
+  <div class="section">
+    <h2>📰 深度分析</h2>
+    <div class="notice">
+      <p><span class="c-warn">今日数据抓取失败，本板块暂停更新。</span></p>
+      <p>源站返回错误码 <span class="c-data">567</span>（blocked），请求 ID 为 <span class="c-tech">1486506490386682002</span>。这意味着今天没有拿到可核实的原始热点数据，<span class="c-warn">按编导规范，宁可不写，也不编造</span>。</p>
+      <p>已做处理：不生成任何未经核实的“深度分析”和“快讯”条目，避免把假消息写进你的选题池。恢复后可访问源站 API 文档手动排查：<span class="c-name">aihot.virxact.com/agent?tab=api#agent-api-recovery</span>。</p>
+      <p>给你的建议：今天可以 <span class="c-good">把时间挪去做存量工作</span>——复盘本周已发视频的完播率与私信转化、把之前存的脚本模板改成客户行业版本、或者把一个原型的功能清单砍到 3 天能做完的最小版本。</p>
+    </div>
+  </div>
+
+  <!-- 📋 快讯 -->
+  <div class="section">
+    <h2>📋 快讯速览</h2>
+    <ul class="quick-list">
+      <li><span class="c-name">数据源 aihot.virxact.com</span>：今日 <span class="c-data">0</span> 条有效快讯，接口返回错误码 <span class="c-data">567</span>，<span class="c-warn">请不要从其他渠道拼凑“今日热点”当作已核实信息</span>。</li>
+      <li><span class="c-name">本报告</span>：由自动任务生成，抓取 <span class="c-data">1</span> 次、失败 <span class="c-data">1</span> 次，整份报告已降级为空数据版，<span class="c-good">模板结构保持不变</span>，下一次抓取成功会自动恢复。</li>
+      <li><span class="c-name">排查入口</span>：错误说明指向 <span class="c-name">Agent API 恢复指南</span>，如需修复请先看该页面；<span class="c-warn">567 通常与访问被拦截有关，别急着改脚本</span>。</li>
+    </ul>
+  </div>
+
+  <!-- 🎬 编导可用的 -->
+  <div class="section">
+    <h2>🎬 编导可用的</h2>
+    <div class="tool-item">
+      <h4>今天先把“脚本库”盘一遍</h4>
+      <p>数据断了不影响你干活。把最近 10 条视频的开头 3 秒抄成一张表，标出每条的钩子类型（提问 / 数字冲击 / 反常识 / 现场画面），你会发现真正跑出来的就那 2 种。<span class="c-good">这个动作零成本，但比刷一天热点有用。</span></p>
+    </div>
+    <div class="tool-item">
+      <h4>把客户常问的 5 个问题，录成 5 条 15 秒素材</h4>
+      <p>实体老板的核心诉求永远是“值不值、靠不靠谱、别人做没做成”。用手机竖屏对着店门口或车间拍，素人感反而更好。<span class="c-data">5</span> 条素材能剪出至少 <span class="c-data">20</span> 条不同开头的版本，够你顶一周。</p>
+    </div>
+    <div class="tool-item">
+      <h4>数据判断：别看播放量，看私信数</h4>
+      <p>实体行业视频的隐藏指标是“私信 + 电话咨询”。一条 <span class="c-data">3000</span> 播放进来 <span class="c-data">4</span> 个咨询，比 <span class="c-data">3</span> 万播放零咨询值钱得多。<span class="c-warn">日报断更不可怕，指标看错方向才是真亏。</span></p>
+    </div>
+  </div>
+
+  <!-- 🛠️ Vibe Coding 可玩的 -->
+  <div class="section">
+    <h2>🛠️ Vibe Coding 可玩的</h2>
+    <div class="tool-item">
+      <h4>给你的采数据脚本加一层“失败降级”</h4>
+      <p>今天的场景就是最好的练习：接口挂了，理想行为不是报错退出，而是<span class="c-tech">输出一份“数据不可用”的降级报告</span>并保留模板结构，同时把错误码、请求 ID 记进日志。这套模式你后面接任何第三方 API 都会用到。</p>
+    </div>
+    <div class="tool-item">
+      <h4>做一个“选题备忘”小页面，纯前端就能跑</h4>
+      <p>不需要后端。用一个本地 JSON 存主题、钩子、参考视频链接、发布日期，页面按标签筛选。<span class="c-good">一天能做完，而且明天就能用上</span>，比等热点强。</p>
+    </div>
+    <div class="tool-item">
+      <h4>把“抓取失败”变成提醒，而不是静默失败</h4>
+      <p>在定时任务里加一个判断：连续 <span class="c-data">2</span> 次抓取返回非 200，就发一条提醒（邮件 / 微信推送 / 桌面通知都行）。<span class="c-tech">AI Agent 跑自动化时，失败通知的优先级永远高于成功通知</span>，因为失败是静默的。</p>
+    </div>
+  </div>
+
+  <div class="footer">AI 日报 · 每日自动生成</div>
+</div>
+</body>
+</html>
